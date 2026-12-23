@@ -65,7 +65,14 @@ Drawing on my foundation in Earth sciences as an alumnus of the University of Wa
     </tr>
   </thead>
   <tbody>
-      <tr>
+    <tr>
+      <td align="center" valign="middle">2026</td>
+      <td align="center" valign="middle"><b>Toronto Bedrock Viewer</b><br><sub>Ali Reza Shahvaran, Abd El Rahman Ali, Shahpar Shoghi, Jerry Zhang</sub></td>
+      <td align="center" valign="middle">An interactive web map of the predicted depth to bedrock in 12 Toronto wards, with its 90% prediction interval, cross-sections, borehole planning notes for any point, and a 3D view of the ground and rock.</td>
+      <td align="center" valign="middle"><a href="https://arshahvaran.github.io/toronto_bedrock_viewer/" target="_blank" rel="noopener noreferrer">Open</a></td>
+      <td align="center" valign="middle"><a href="https://arshahvaran.github.io/toronto_bedrock_viewer/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/arshahvaran/arshahvaran/main/toronto_bedrock_viewer.png" width="100%" alt="Toronto Bedrock Viewer preview"></a></td>
+    </tr>
+    <tr>
       <td align="center" valign="middle">2026</td>
       <td align="center" valign="middle"><b>Math Playground</b><br><sub>Ali Reza Shahvaran</sub></td>
       <td align="center" valign="middle">Interactive, parameter-driven visualizations of classic results in probability, from a Galton board and Buffon's needle to Monte Carlo π, the arcsine law, and diffusion-limited aggregation, each converging to a verifiable value.</td>
@@ -74,7 +81,7 @@ Drawing on my foundation in Earth sciences as an alumnus of the University of Wa
     </tr>
     <tr>
       <td align="center" valign="middle">2026</td>
-      <td align="center" valign="middle"><b>BC Wildfire Susceptibility Explorer</b><br><sub>Ali Reza Shahvaran, Roohollah Noori, Mojtaba Sadegh, Kaveh Madani, Amir AghaKouchak</sub></td>
+      <td align="center" valign="middle"><b>BC Wildfire Susceptibility Explorer</b><br><sub>Ali Reza Shahvaran, Roohollah Noori, Sayed M. Bateni, Changhyun Jun, Kaveh Madani, Mojtaba Sadegh, Amir AghaKouchak</sub></td>
       <td align="center" valign="middle">An Earth Engine app for reading calibrated, uncertainty-aware wildfire ignition susceptibility maps of British Columbia.</td>
       <td align="center" valign="middle"><a href="https://ee-arshahvaran.projects.earthengine.app/view/bc-wildfire" target="_blank" rel="noopener noreferrer">Open</a></td>
       <td align="center" valign="middle"><a href="https://ee-arshahvaran.projects.earthengine.app/view/bc-wildfire" target="_blank" rel="noopener noreferrer"><img src="https://github.com/arshahvaran/arshahvaran/blob/main/bc-wildfire-susceptibility-explorer.png" width="100%" alt="BC Wildfire Susceptibility Explorer preview"></a></td>
@@ -84,7 +91,7 @@ Drawing on my foundation in Earth sciences as an alumnus of the University of Wa
       <td align="center" valign="middle"><b>Hydrograph Metrics Explorer (HME)</b><br><sub>Ali Reza Shahvaran, Elham Soleimanian, Rezgar Arabzadeh, Bryan Tolson, James Craig</sub></td>
       <td align="center" valign="middle">A browser-based evaluation tool that computes timing- and shape-aware hydrograph metrics alongside conventional ones such as NSE and KGE, updating every metric live as users shift, scale, or offset their flow series.</td>
       <td align="center" valign="middle"><a href="https://arshahvaran.github.io/hydrograph_metrics_explorer" target="_blank" rel="noopener noreferrer">Open</a></td>
-      <td align="center" valign="middle"><a href="https://arshahvaran.github.io/hydrograph_metrics_explorer" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/arshahvaran/arshahvaran/main/hydrograph_metrics_explorer.png" width="100%" alt="Hydrograph Metrics Explorer preview"></a>
+      <td align="center" valign="middle"><a href="https://arshahvaran.github.io/hydrograph_metrics_explorer" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/arshahvaran/arshahvaran/main/hydrograph_metrics_explorer.png" width="100%" alt="Hydrograph Metrics Explorer preview"></a></td>
     </tr>
     <tr>
       <td align="center" valign="middle">2026</td>
@@ -137,7 +144,7 @@ Drawing on my foundation in Earth sciences as an alumnus of the University of Wa
     </tr>
     <tr>
       <td align="center" valign="middle">2024</td>
-      <td align="center" valign="middle"><b>Western Lake Ontario Chlorophyll-a Online Visualizer</b><br><sub>Ali Reza Shahvaran, Homa Kheyrollah Pour, Caren Binding, Philippe Van Cappellen, Moulik Budhiraja</sub></td>
+      <td align="center" valign="middle"><b>Western Lake Ontario Chlorophyll-a Concentration Online Visualizer</b><br><sub>Ali Reza Shahvaran, Homa Kheyrollah Pour, Caren Binding, Philippe Van Cappellen, Moulik Budhiraja</sub></td>
       <td align="center" valign="middle">An interactive web map presenting satellite-derived chlorophyll-a concentrations across western Lake Ontario, hosting the 2013 to 2023 Landsat dataset from the published study at https://doi.org/10.1016/j.scitotenv.2025.178881.</td>
       <td align="center" valign="middle"><a href="https://reseclabmap.ca/lake-chlorophyll" target="_blank" rel="noopener noreferrer">Open</a></td>
       <td align="center" valign="middle"><a href="https://reseclabmap.ca/lake-chlorophyll" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/arshahvaran/arshahvaran/main/lake-chlorophyll.png" width="100%" alt="Western Lake Ontario Chlorophyll-a visualizer preview"></a></td>
