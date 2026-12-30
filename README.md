@@ -67,6 +67,13 @@ Drawing on my foundation in Earth sciences as an alumnus of the University of Wa
   <tbody>
     <tr>
       <td align="center" valign="middle">2026</td>
+      <td align="center" valign="middle"><b>BC Flood Susceptibility Explorer</b><br><sub>Ali Reza Shahvaran, Roohollah Noori, Hamid Moradkhani, Kaveh Madani, Amir AghaKouchak</sub></td>
+      <td align="center" valign="middle">An Earth Engine app for reading and comparing two flood susceptibility maps of British Columbia, with their uncertainty.</td>
+      <td align="center" valign="middle"><a href="https://ee-arshahvaran.projects.earthengine.app/view/bc-flood" target="_blank" rel="noopener noreferrer">Open</a></td>
+      <td align="center" valign="middle"><a href="https://ee-arshahvaran.projects.earthengine.app/view/bc-flood" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/arshahvaran/arshahvaran/main/bc-flood-susceptibility-explorer.png" width="100%" alt="BC Flood Susceptibility Explorer preview"></a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">2026</td>
       <td align="center" valign="middle"><b>Toronto Bedrock Viewer</b><br><sub>Ali Reza Shahvaran, Abd El Rahman Ali, Shahpar Shoghi, Jerry Zhang</sub></td>
       <td align="center" valign="middle">An interactive web map of the predicted depth to bedrock in 12 Toronto wards, with its 90% prediction interval, cross-sections, borehole planning notes for any point, and a 3D view of the ground and rock.</td>
       <td align="center" valign="middle"><a href="https://arshahvaran.github.io/toronto_bedrock_viewer/" target="_blank" rel="noopener noreferrer">Open</a></td>
